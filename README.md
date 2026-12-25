@@ -7,6 +7,8 @@ I build and improve software that helps businesses run their day-to-day operatio
 
 ## Technical skills
 
+**Core skills:** C# · Software development · ASP.NET Core · SQL Server · Software architecture
+
 **Backend:** C# · .NET Framework · ASP.NET Core Web API · REST APIs · Entity Framework 6 · EF Core · LINQ  
 **Desktop and data:** WPF · XAML · DevExpress · SQL Server  
 **Engineering:** Git · Debugging · Unit and functional testing · Code review · Requirements analysis · Application support  
