@@ -20,12 +20,12 @@ I build and improve software that helps businesses run their day-to-day operatio
 
 ## Featured engineering work
 
-### Customised ERP — enterprise applications
+### Customised ERP: enterprise applications
 Developed and supported finance, procurement, inventory and operational modules in a multi-company ERP using C#, WPF, Entity Framework and SQL Server. Investigated production defects and implemented features including idle sign-out across 100+ windows.
 
 [View ERP case study](https://talhajavedawan.github.io/portfolio/work.html) · [Architecture and engineering notes](https://github.com/talhajavedawan/portfolio/blob/main/docs/ARCHITECTURE.md)
 
-### ERP_WEB — ASP.NET Core development
+### ERP_WEB: ASP.NET Core development
 Ongoing work on an ERP web backend, including REST API design, database integration and role-based access control. The source repository is currently private.
 
 ### Portfolio and engineering examples
