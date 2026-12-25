@@ -1,16 +1,20 @@
 # Talha Javed
 
-**Software Engineer | C# / .NET | ASP.NET Core | SQL Server | Enterprise Applications**  
-London, UK · 6+ years of professional experience
+**Software Engineer | C# / .NET | Backend & Full-Stack Development | Enterprise Applications**  
+London, UK · Nearly six years of commercial experience · MSc Software Engineering (Distinction)
 
-I build, maintain and improve business-critical software. Over six years, I've worked on a customised, multi-company ERP platform supporting approximately 200–250 users across nine businesses. My experience spans feature development, debugging production issues, database troubleshooting, REST APIs and coordinating software delivery.
+I build and improve software that helps businesses run their day-to-day operations. My background spans backend and full-stack development, custom ERP and SaaS solutions, system integration and technical product management. I've worked on a multi-company ERP platform supporting approximately 200–250 users across nine businesses. I combine hands-on engineering with experience coordinating delivery and working with stakeholders.
 
 ## Technical skills
 
 **Backend:** C# · .NET Framework · ASP.NET Core Web API · REST APIs · Entity Framework 6 · EF Core · LINQ  
 **Desktop and data:** WPF · XAML · DevExpress · SQL Server  
 **Engineering:** Git · Debugging · Unit and functional testing · Code review · Requirements analysis · Application support  
-**Additional experience:** Angular · Agile/Scrum · Technical coordination · Mentoring
+**Web and integration:** Angular · TypeScript · Full-stack web development · Third-party integrations · Legacy modernisation  
+**Enterprise systems:** ERP · SaaS development · Finance and accounting · HR and payroll · Inventory · CRM · Reporting and business intelligence · Process automation · Data analytics  
+**Architecture and delivery:** Software architecture · Database design and migration · Agile/Scrum · Project management · Technical leadership · Resource coordination · IT consulting  
+**Cloud and CI/CD:** Docker · Jenkins · AWS EC2/ECR (including academic project work)  
+**Additional digital experience:** UI/UX design · SEO · Content management
 
 ## Featured engineering work
 
@@ -32,7 +36,8 @@ A public portfolio presenting commercial project experience, engineering decisio
 - Supported business-critical ERP workflows used by approximately 200–250 users across nine businesses.
 - Worked across feature development, production troubleshooting, data integrity and performance improvements.
 - Coordinated five graduate developers working on ASP.NET Core Web API and Angular ERP features.
-- Progressed through software engineering and technical product responsibilities.
+- Progressed from Software Engineer to Senior Software Engineer at MicroKosm (2019–2023), then Technical Product Manager at Haana Tech (2024–2025).
+- Combined development and delivery coordination across enterprise software, web solutions, integrations and digital transformation initiatives.
 
 ## Connect
 
