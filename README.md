@@ -1,6 +1,6 @@
 # Talha Javed
 
-**Software Engineer | C# / .NET | Backend & Full-Stack Development | Enterprise Applications**  
+**Software Engineer | C# and .NET | Backend & Full-Stack Development | Enterprise Applications**  
 London, UK · Nearly six years of commercial experience · MSc Software Engineering (Distinction)
 
 I build and improve software that helps businesses run their day-to-day operations. My background spans backend and full-stack development, custom ERP and SaaS solutions, system integration and technical product management. I've worked on a multi-company ERP platform supporting approximately 200–250 users across nine businesses. I combine hands-on engineering with experience coordinating delivery and working with stakeholders.
@@ -14,9 +14,9 @@ I build and improve software that helps businesses run their day-to-day operatio
 **Engineering:** Git · Debugging · Unit and functional testing · Code review · Requirements analysis · Application support  
 **Web and integration:** Angular · TypeScript · Full-stack web development · Third-party integrations · Legacy modernisation  
 **Enterprise systems:** ERP · SaaS development · Finance and accounting · HR and payroll · Inventory · CRM · Reporting and business intelligence · Process automation · Data analytics  
-**Architecture and delivery:** Software architecture · Database design and migration · Agile/Scrum · Project management · Technical leadership · Resource coordination · IT consulting  
-**Cloud and CI/CD:** Docker · Jenkins · AWS EC2/ECR (including academic project work)  
-**Additional digital experience:** UI/UX design · SEO · Content management
+**Architecture and delivery:** Software architecture · Database design and migration · Agile and Scrum · Project management · Technical leadership · Resource coordination · IT consulting  
+**Cloud and continuous integration and delivery:** Docker · Jenkins · AWS EC2 and ECR (including academic project work)  
+**Additional digital experience:** user interface and user experience design · SEO · Content management
 
 ## Featured engineering work
 
